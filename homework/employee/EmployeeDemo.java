@@ -1,4 +1,4 @@
-package homework;
+package homework.employee;
 
 import java.util.ArrayList;
 import java.util.Scanner;
@@ -44,7 +44,7 @@ public class EmployeeDemo {
                     break;
             }
                 case 2: {
-                    ArrayList<Employee> employees = employeeStorage.getAllEmployees();
+                  Employee[] employees = employeeStorage.getAllEmployees();
                     for (Employee employee : employees) {
                         System.out.println(employee);
                     }
@@ -67,8 +67,8 @@ public class EmployeeDemo {
                 case 4: {
                     System.out.println("Please input company name:");
                     String companyName = scanner.nextLine();
-                    ArrayList<Employee> employees = employeeStorage.findEmployeesByCompanyName(companyName);
-                    if (employees.isEmpty()) {
+                    Employee[] employees = employeeStorage.findEmployeesByCompanyName(companyName);
+                    if (employees.length ==0) {
                         System.out.println("Employee not found:");
                     } else {
 
